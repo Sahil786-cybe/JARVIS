@@ -1,7 +1,6 @@
-# 🤖 MARK XXXIX-OR (39)
-### The Ultimate Cross-Platform Personal AI Assistant — By FatihMakes
+# 🤖 JARVIS - Personal AI Assistant
 
-> 📺 **[Watch the full setup video on YouTube](https://youtu.be/ldvDNzwnM8k)**
+### The Ultimate Cross-Platform Personal AI Assistant
 
 A real-time voice AI that can hear, see, understand, and control your computer — on any OS. Supporting Windows, macOS, and Linux. Local execution. Zero subscriptions. Engineered for total autonomy.
 
@@ -9,7 +8,7 @@ A real-time voice AI that can hear, see, understand, and control your computer �
 
 ## ✨ Overview
 
-MARK XXXIX-OR represents the pinnacle of the Jarvis series, evolving into a more flexible and robust system. It bridges the gap between the operating system and human intent. Through natural dialogue, Mark 39 analyzes your screen, processes uploaded documents, and executes complex workflows with a brand-new, adaptive interface.
+JARVIS bridges the gap between the operating system and human intent. Through natural dialogue, it analyzes your screen, processes uploaded documents, and executes complex workflows with a brand-new, adaptive interface.
 
 It's not just an assistant — it's an extension of your digital life.
 
@@ -29,27 +28,27 @@ It's not just an assistant — it's an extension of your digital life.
 
 ---
 
-## 🆕 What's New in XXXIX-OR
+## 🆕 Features
 
-- 📂 **Advanced File Handling** — New support for direct file uploads. Drop PDFs, source code, or images into the assistant to have them analyzed, summarized, or edited instantly.
-- 🎨 **Adaptive & Flexible UI** — A complete overhaul of the interface. The new UI is fully resizable and responsive, featuring transparency controls and customizable layouts to fit your workspace perfectly.
-- 🐧🍎 **Refined Cross-Platform Stability** — Major fixes for macOS and Linux compatibility. Core system actions are now more consistent across all three major operating systems.
-- ⚡ **Optimized Core Engine** — Significant performance boost in tool-calling logic and response generation, resulting in a 40% faster interaction speed.
-- 🔀 **OpenRouter Integration** — Selected action modules (web search, memory, flight finder, desktop control, and more) now route their LLM calls through OpenRouter's free-tier models. This significantly increases the effective request limit without any additional cost, while Gemini Live continues to handle real-time voice and tool-calling.
+- 📂 **Advanced File Handling** — Direct file uploads. Drop PDFs, source code, or images into the assistant to have them analyzed, summarized, or edited instantly.
+- 🎨 **Adaptive & Flexible UI** — Fully resizable and responsive interface with transparency controls and customizable layouts.
+- 🐧🍎 **Cross-Platform Stability** — Works consistently across Windows, macOS, and Linux.
+- ⚡ **Optimized Core Engine** — Significant performance boost in tool-calling logic and response generation.
+- 🔀 **OpenRouter Integration** — Selected action modules route LLM calls through OpenRouter's free-tier models, increasing the effective request limit at no extra cost.
 
 ---
 
 ## ⚡ Quick Start
 
 ```bash
-git clone https://github.com/FatihMakes/Mark-XXXIX-OR.git
-cd Mark-XXXIX-OR
+git clone https://github.com/Sahil786-cybe/JARVIS.git
+cd JARVIS
 pip install -r requirements.txt
 playwright install
 python main.py
 ```
 
-> ⚠️ **Installation Note:** To keep the repository lightweight, some OS-specific dependencies are not bundled in `requirements.txt`. If you run into a `ModuleNotFoundError`, simply install the missing package via `pip install <module_name>` for your specific system.
+> ⚠️ **Installation Note:** If you run into a `ModuleNotFoundError`, simply install the missing package via `pip install <module_name>` for your specific system.
 
 ---
 
@@ -64,19 +63,24 @@ python main.py
 
 ---
 
+## 🔑 API Keys Setup
+
+1. **Gemini API Key** — Get it free at https://aistudio.google.com/app/apikey
+2. **OpenRouter API Key** — Get it free at https://openrouter.ai/settings/keys
+
+Add both keys to `config/api_keys.json`:
+
+```json
+{
+  "gemini_api_key": "YOUR_GEMINI_API_KEY",
+  "openrouter_api_key": "YOUR_OPENROUTER_API_KEY",
+  "os_system": "windows"
+}
+```
+
+---
+
 ## ⚠️ License
 
 Personal and non-commercial use only.
 Licensed under **[Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)**.
-
----
-
-## 👤 Connect with the Creator
-
-Engineered by a developer building a real-world JARVIS-style assistant.
-⭐ **Star the repository to support the journey to Mark 100.**
-
-| Platform | Link |
-|---|---|
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
